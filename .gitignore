@@ -1,0 +1,15 @@
+# .NET derleme ve geçici veritabanı dosyaları
+backend/bin/
+backend/obj/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Node.js / React bağımlılıkları (npm install ile zaten geri yüklenir)
+frontend/node_modules/
+frontend/dist/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+.vscode/
